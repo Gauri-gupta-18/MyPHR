@@ -1,0 +1,29 @@
+{
+  "name": "myphr-server",
+  "version": "2.0.0",
+  "description": "MyPHR - Public Health Record Management System Backend",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "install:client": "npm install --prefix client",
+    "build": "npm run build --prefix client",
+    "client": "npm run dev --prefix client",
+    "test": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "MyPHR Team",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^6.13.6",
+    "validator": "^13.12.0"
+  }
+}

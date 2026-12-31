@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Environment & secrets
+config.env
+.env
+.env.*
+!.env.example
+!config.env.example
+
+# Local database & generated builds
+data/
+client/build/
+dist/
+coverage/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.nyc
